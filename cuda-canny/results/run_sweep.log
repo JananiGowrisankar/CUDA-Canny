@@ -1,0 +1,11 @@
+GPU: Tesla T4
+color_640x480.ppm              640x480   cpu     11.02 ms gpu_sweep     2.54 ms (99 passes) speedup    4.3x mismatches 0
+shapes_1024x1024.pgm          1024x1024  cpu     36.42 ms gpu_sweep     9.34 ms (293 passes) speedup    3.9x mismatches 0
+shapes_1920x1080.pgm          1920x1080  cpu     73.05 ms gpu_sweep    12.59 ms (279 passes) speedup    5.8x mismatches 0
+shapes_256x256.pgm             256x256   cpu      2.54 ms gpu_sweep     0.97 ms (44 passes) speedup    2.6x mismatches 0
+shapes_3840x2160.pgm          3840x2160  cpu    519.38 ms gpu_sweep    65.69 ms (345 passes) speedup    7.9x mismatches 0
+shapes_4096x4096.pgm          4096x4096  cpu    606.93 ms gpu_sweep   367.29 ms (1384 passes) speedup    1.7x mismatches 0
+shapes_512x512.pgm             512x512   cpu      9.06 ms gpu_sweep     1.66 ms (67 passes) speedup    5.5x mismatches 0
+spiral_1024x1024.pgm          1024x1024  cpu     32.77 ms gpu_sweep     7.23 ms (219 passes) speedup    4.5x mismatches 0
+Processed 8 images. Edge maps: results/edges_sweep  Timings: results/timings_sweep.csv
+Verification: PASS (GPU matches CPU exactly)

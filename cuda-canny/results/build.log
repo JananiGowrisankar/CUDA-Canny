@@ -1,0 +1,6 @@
+mkdir -p build
+g++ -O3 -std=c++17 -Wall -Wextra -I. -c src/main.cc -o build/main.o
+g++ -O3 -std=c++17 -Wall -Wextra -I. -c src/image_io.cc -o build/image_io.o
+g++ -O3 -std=c++17 -Wall -Wextra -I. -c src/canny_cpu.cc -o build/canny_cpu.o
+nvcc -O3 -std=c++17 -I. -c src/canny_gpu.cu -o build/canny_gpu.o
+nvcc build/main.o build/image_io.o build/canny_cpu.o build/canny_gpu.o -o canny -lstdc++fs
