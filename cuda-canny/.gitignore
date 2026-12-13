@@ -1,0 +1,5 @@
+build/
+canny
+data/
+results.zip
+__pycache__/
